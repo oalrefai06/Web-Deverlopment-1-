@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>javascript strings</title>
+    <style>
+      body { font-family: sans-serif; margin: 0; padding: 0; }
+      .navbar { background-color: #333; overflow: hidden; }
+      .navbar a, .dropdown .dropbtn { float: left; display: block; color: white; text-align: center; padding: 14px 16px; text-decoration: none; font-size: 16px; border: none; background: none; font-weight: bold; }
+      .dropdown { float: left; overflow: hidden; }
+      .navbar a:hover, .dropdown:hover .dropbtn { background-color: #555; }
+      .dropdown-content { display: none; position: absolute; background-color: #f9f9f9; min-width: 160px; box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2); z-index: 1; }
+      .dropdown-content a { float: none; color: black; padding: 12px 16px; text-decoration: none; display: block; text-align: left; }
+      .dropdown-content a:hover { background-color: #ddd; }
+      .dropdown:hover .dropdown-content { display: block; }
+      .main-content { padding: 20px; }
+      button { padding: 8px 16px; font-size: 14px; cursor: pointer; }
+    </style>
+  </head>
+  <body>
+
+<div class="navbar">
+  <a href="index.html">home</a>
+  <div class="dropdown">
+    <button class="dropbtn">html</button>
+    <div class="dropdown-content">
+      <a href="htmlheadings.html">headings and text</a>
+      <a href="htmllinks.html">links and images</a>
+      <a href="htmltables.html">tables structure</a>
+      <a href="htmllists.html">lists types</a>
+      <a href="htmlblocks.html">block and inline</a>
+      <a href="htmliframes.html">iframes and paths</a>
+      <a href="htmlforms.html">forms and inputs</a>
+      <a href="htmlvideo.html">video multimedia</a>
+    </div>
+  </div>
+  <div class="dropdown">
+    <button class="dropbtn">css</button>
+    <div class="dropdown-content">
+      <a href="cssboxmodel.html">box model basics</a>
+      <a href="csstextcolors.html">text and colors</a>
+      <a href="cssfonts.html">fonts and sizes</a>
+      <a href="cssposition.html">positioning layout</a>
+      <a href="cssflexbox.html">flexbox container</a>
+      <a href="cssgrid.html">grid container</a>
+      <a href="csscombinators.html">css combinators</a>
+      <a href="csspseudoclasses.html">pseudo classes</a>
+      <a href="csspseudoelements.html">pseudo elements</a>
+      <a href="cssopacity.html">css opacity</a>
+      <a href="cssnavbars.html">css navigation</a>
+      <a href="cssdropdowns.html">css dropdowns</a>
+      <a href="cssattrselectors.html">attribute selectors</a>
+      <a href="csstooltips.html">css tooltips</a>
+      <a href="cssgallery.html">image gallery</a>
+    </div>
+  </div>
+  <div class="dropdown">
+    <button class="dropbtn">js</button>
+    <div class="dropdown-content">
+      <a href="jsvariables.html">variables and math</a>
+      <a href="jsconditions.html">conditional statements</a>
+      <a href="jsloops.html">loops execution</a>
+      <a href="jsarrays.html">arrays management</a>
+      <a href="jsevents.html">events handling</a>
+      <a href="jsobjects.html">javascript objects</a>
+      <a href="jsfunctions.html">javascript functions</a>
+      <a href="jsstrings.html">javascript strings</a>
+    </div>
+  </div>
+</div>
+
+<div class="main-content">
+  <h2>javascript string data handling</h2>
+  <p id="string-demo">click the button to calculate the character length index profile of the target string variable text block.</p>
+  <button onclick="checkstringlength()">check length</button>
+</div>
+
+<script>
+  function checkstringlength() {
+    var text = "abcdefghijklmnopqrstuvwxyz";
+    document.getElementById("string-demo").innerHTML = "the total length value of the alphabet string variable tracking is " + text.length;
+  }
+</script>
+
+  </body>
+</html>
